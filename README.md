@@ -1,6 +1,6 @@
 # TicketFlow
-TicketFlow is a multi-user ticket management webapp with two modes:
-**Personal Mode** – create, assign, track, and complete your own tickets.
+TicketFlow is a multi-user ticket management webapp with two modes:<br/>
+**Personal Mode** – create, assign, track, and complete your own tickets.<br/>
 **Company Mode** – team members can see shared tickets, assign tickets to colleagues, and see real-time status changes.
 
 ## Core ticket workflow
