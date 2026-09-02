@@ -1,44 +1,39 @@
 # TicketFlow
+TicketFlow is a multi-user ticket management webapp with two modes:
+**Personal Mode** – create, assign, track, and complete your own tickets.
+**Company Mode** – team members can see shared tickets, assign tickets to colleagues, and see real-time status changes.
 
-React + Vite frontend and Node/Express/PostgreSQL API.
+## Core ticket workflow
 
-## Run API
-1. Create PostgreSQL database `ticket_system`.
-2. Run `schema.sql`.
-3. Copy `.env.example` to `.env` and set DATABASE_URL/JWT_SECRET.
-4. `npm install && npm run dev`
+Created → Seen → In Progress → Completed
 
-## Run frontend
-`cd client && npm install && npm run dev`
-
-The starter implements registration/login, ticket creation, assignment, shared ticket visibility, Seen, In Progress, Completed, priority, and an activity event table.
-
-For production add WebSockets/SSE for instant team updates, company/workspace membership, comments, attachments, notifications, audit logs, pagination, validation, rate limiting, and role permissions.
-
-
---------
-
-I created a working TicketFlow starter project with:
-
-React + Vite frontend
-Node.js + Express REST API
-PostgreSQL database
-User registration/login with JWT
-Create and assign tickets
-Shared company tickets
-Ticket states: Open → Seen → In Progress → Completed
-Priority levels
-Ticket activity/event tracking
-Responsive dashboard
-
-The architecture follows the common Node/Express + PostgreSQL ticket-management approach. [1] Role-based access can also be expanded using JWT authorization. [5]
-
-Project download
-
-Download the complete TicketFlow project
+### TicketFlow implements<br/>
+Registration/login<br/>
+Create and assign tickets<br/>
+Shared company tickets<br/>
+Ticket states: Open → Seen → In Progress → Completed<br/>
+Priority levels<br/>
+Ticket activity/event tracking<br/>
+Responsive dashboard<br/>
 
 
-Important feature
+## Screenshots
+Login page<br/>
+<img width="800" height="500" alt="Login page" src="https://github.com/user-attachments/assets/0fb284cd-ae81-4c9b-b6d0-08a190f5dd2f" />
+
+Dashboard<br/>
+<img width="800" height="500" alt="Dashboard" src="https://github.com/user-attachments/assets/8b60c3ec-0e7e-486b-b281-89ab392d6a4b" />
+
+
+
+## Tech Stack
+React + Vite frontend<br/>
+Node.js + Express REST API<br/>
+PostgreSQL database<br/>
+User registration/login with JWT<br/>
+
+
+### Important feature
 
 When someone opens a ticket:
 
